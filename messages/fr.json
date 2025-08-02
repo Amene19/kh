@@ -1,0 +1,82 @@
+{
+  "navigation": {
+    "home": "Accueil",
+    "services": "Services",
+    "pricing": "Tarifs",
+    "testimonials": "Témoignages",
+    "contact": "Contact"
+  },
+  "hero": {
+    "title": "Élevez Votre Marque avec",
+    "subtitle": "Kreative Hub",
+    "description": "Nous transformons les entreprises e-commerce grâce au marketing des médias sociaux innovant, à la création de contenu et aux solutions numériques.",
+    "cta": "Commencer Aujourd'hui",
+    "quote": "L'innovation distingue un leader d'un suiveur."
+  },
+  "services": {
+    "title": "Nos Services",
+    "subtitle": "Solutions de marketing digital complètes adaptées au succès e-commerce",
+    "contentCreation": {
+      "title": "Création de Contenu",
+      "description": "Contenu visuel engageant qui convertit les visiteurs en acheteurs",
+      "features": ["Graphiques Médias Sociaux", "Photographie Produit", "Contenu Vidéo", "Storytelling de Marque"]
+    },
+    "mediaBuying": {
+      "title": "Achat Média",
+      "description": "Placements publicitaires stratégiques qui maximisent votre ROI",
+      "features": ["Publicités Facebook", "Campagnes Instagram", "Google Ads", "Analyses de Performance"]
+    },
+    "webDevelopment": {
+      "title": "Développement Web",
+      "description": "Sites web haute conversion conçus pour le succès e-commerce",
+      "features": ["Sites E-commerce", "Pages d'Atterrissage", "Optimisation Mobile", "Intégration SEO"]
+    }
+  },
+  "pricing": {
+    "title": "Plans Tarifaires",
+    "subtitle": "Choisissez le plan parfait pour la croissance de votre entreprise",
+    "monthly": "Mensuel",
+    "annual": "Annuel",
+    "starter": {
+      "name": "Débutant",
+      "price": "499€",
+      "description": "Parfait pour les petites entreprises commençant leur parcours numérique",
+      "features": ["5 Publications/Semaine", "Analyses de Base", "Support Email", "1 Configuration Campagne"]
+    },
+    "professional": {
+      "name": "Professionnel",
+      "price": "999€",
+      "description": "Idéal pour les entreprises en croissance prêtes à évoluer",
+      "features": ["15 Publications/Semaine", "Analyses Avancées", "Support Prioritaire", "3 Configurations Campagnes", "Appel Stratégique Mensuel"]
+    },
+    "enterprise": {
+      "name": "Entreprise",
+      "price": "1999€",
+      "description": "Pour les entreprises établies recherchant une croissance maximale",
+      "features": ["Contenu Illimité", "Tableau de Bord Personnalisé", "Support 24/7", "Campagnes Illimitées", "Appels Stratégiques Hebdomadaires", "Gestionnaire de Compte Dédié"]
+    }
+  },
+  "testimonials": {
+    "title": "Ce Que Disent Nos Clients",
+    "subtitle": "Histoires de succès d'entreprises que nous avons aidées à grandir"
+  },
+  "contact": {
+    "title": "Prêt à Transformer Votre Entreprise?",
+    "subtitle": "Contactez notre équipe d'experts",
+    "form": {
+      "name": "Nom",
+      "email": "Email",
+      "message": "Message",
+      "submit": "Envoyer Message"
+    },
+    "callNow": "Appelez Maintenant",
+    "phone": "+1 (555) 123-4567"
+  },
+  "footer": {
+    "description": "Transformer les entreprises e-commerce grâce à des solutions de marketing digital innovantes.",
+    "quickLinks": "Liens Rapides",
+    "services": "Services",
+    "followUs": "Suivez-Nous",
+    "copyright": "© 2024 Kreative Hub. Tous droits réservés."
+  }
+}

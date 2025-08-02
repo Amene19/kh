@@ -1,0 +1,82 @@
+{
+  "navigation": {
+    "home": "Home",
+    "services": "Services",
+    "pricing": "Pricing",
+    "testimonials": "Testimonials",
+    "contact": "Contact"
+  },
+  "hero": {
+    "title": "Elevate Your Brand with",
+    "subtitle": "Kreative Hub",
+    "description": "We transform e-commerce businesses through innovative social media marketing, content creation, and digital solutions.",
+    "cta": "Get Started Today",
+    "quote": "Innovation distinguishes between a leader and a follower."
+  },
+  "services": {
+    "title": "Our Services",
+    "subtitle": "Comprehensive digital marketing solutions tailored for e-commerce success",
+    "contentCreation": {
+      "title": "Content Creation",
+      "description": "Engaging visual content that converts browsers into buyers",
+      "features": ["Social Media Graphics", "Product Photography", "Video Content", "Brand Storytelling"]
+    },
+    "mediaBuying": {
+      "title": "Media Buying",
+      "description": "Strategic ad placements that maximize your ROI",
+      "features": ["Facebook Ads", "Instagram Campaigns", "Google Ads", "Performance Analytics"]
+    },
+    "webDevelopment": {
+      "title": "Web Development",
+      "description": "High-converting websites built for e-commerce success",
+      "features": ["E-commerce Sites", "Landing Pages", "Mobile Optimization", "SEO Integration"]
+    }
+  },
+  "pricing": {
+    "title": "Pricing Plans",
+    "subtitle": "Choose the perfect plan for your business growth",
+    "monthly": "Monthly",
+    "annual": "Annual",
+    "starter": {
+      "name": "Starter",
+      "price": "$499",
+      "description": "Perfect for small businesses starting their digital journey",
+      "features": ["5 Social Media Posts/Week", "Basic Analytics", "Email Support", "1 Campaign Setup"]
+    },
+    "professional": {
+      "name": "Professional",
+      "price": "$999",
+      "description": "Ideal for growing businesses ready to scale",
+      "features": ["15 Social Media Posts/Week", "Advanced Analytics", "Priority Support", "3 Campaign Setups", "Monthly Strategy Call"]
+    },
+    "enterprise": {
+      "name": "Enterprise",
+      "price": "$1999",
+      "description": "For established businesses seeking maximum growth",
+      "features": ["Unlimited Content", "Custom Analytics Dashboard", "24/7 Support", "Unlimited Campaigns", "Weekly Strategy Calls", "Dedicated Account Manager"]
+    }
+  },
+  "testimonials": {
+    "title": "What Our Clients Say",
+    "subtitle": "Success stories from businesses we've helped grow"
+  },
+  "contact": {
+    "title": "Ready to Transform Your Business?",
+    "subtitle": "Get in touch with our team of experts",
+    "form": {
+      "name": "Name",
+      "email": "Email",
+      "message": "Message",
+      "submit": "Send Message"
+    },
+    "callNow": "Call Us Now",
+    "phone": "+1 (555) 123-4567"
+  },
+  "footer": {
+    "description": "Transforming e-commerce businesses through innovative digital marketing solutions.",
+    "quickLinks": "Quick Links",
+    "services": "Services",
+    "followUs": "Follow Us",
+    "copyright": "© 2024 Kreative Hub. All rights reserved."
+  }
+}
